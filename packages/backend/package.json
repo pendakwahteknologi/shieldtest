@@ -20,7 +20,7 @@
     "@fastify/static": "^7.0.0",
     "@shieldtest/shared": "*",
     "bcrypt": "^5.1.0",
-    "bullmq": "^5.76.5",
+    "bullmq": "^6.9.0",
     "dotenv": "^16.4.0",
     "drizzle-orm": "^0.30.0",
     "fastify": "^4.28.0",
